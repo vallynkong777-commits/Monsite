@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gagne de l'argent avec ton téléphone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <h1>💸 Transforme ton téléphone en machine à revenus</h1>
+  <p>Chaque clic peut te rapporter de l’argent grâce à nos produits affiliés</p>
+
+  <h2 id="money">💰 Gains aujourd’hui : 0$</h2>
+
+  <div>
+    <a href="https://partners.ly/rl_d4654d41" class="btn">Produit 1</a>
+    <a href="https://partners.ly/rl_wi9b351j" class="btn">Produit 2</a>
+    <a href="https://chariow.ly/8ZZ9HE36GM" class="btn">Produit 3</a>
+    <a href="https://chariow.ly/7HC43UG7PG" class="btn">Produit 4</a>
+    <a href="https://chariow.ly/DHMRJGFGSZ" class="btn">Produit 5</a>
+    <a href="https://chariow.ly/DNPJXX18L5" class="btn">Produit 6</a>
+    <a href="https://chariow.ly/CGNS7H9DRT" class="btn">Produit 7</a>
+    <a href="https://chariow.ly/K7ARCM0HGY" class="btn">Produit 8</a>
+  </div>
+</div>
+
+<div class="section">
+  <h2>🔥 Pourquoi ça marche ?</h2>
+  <div class="card">✔️ 100% gratuit</div>
+  <div class="card">✔️ Accessible à tous</div>
+  <div class="card">✔️ Revenus passifs</div>
+</div>
+
+<div class="section">
+  <h2>📩 Reçois des astuces pour gagner plus</h2>
+  <input type="email" placeholder="Entre ton email">
+  <br>
+  <a href="https://partners.ly/rl_d4654d41" class="btn">Recevoir + Commencer</a>
+</div>
+
+<div class="section">
+  <h2>⚡ Déjà des utilisateurs gagnent</h2>
+  <p>"J’ai gagné 20$ en 2 jours"</p>
+  <p>"Simple et rapide"</p>
+</div>
+
+<div id="creator-dashboard" class="section">
+  <h2>📊 Espace Créateur</h2>
+  <div class="dashboard-item" id="total-clicks">Total clics produits : 0</div>
+  <div class="dashboard-item" id="total-gains">Revenus estimés : 0$</div>
+  <div class="dashboard-item">Nombre de mails collectés : 0</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.hero {
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #94a3b8;
+}
+
+.btn {
+  background: #22c55e;
+  padding: 15px 25px;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 10px 5px;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  width: 70%;
+  margin-top: 10px;
+}
+
+#creator-dashboard {
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 40px 20px;
+}
+
+.dashboard-item {
+  margin: 15px 0;
+  font-size: 1.1em;
+}
+// Simulation de gains et statistiques
+let money = 0;
+let clicks = 0;
+
+const moneyEl = document.getElementById("money");
+const clicksEl = document.getElementById("total-clicks");
+const gainsEl = document.getElementById("total-gains");
+
+// Compteur gains simulés
+setInterval(() => {
+  money += Math.floor(Math.random() * 3);
+  moneyEl.innerText = "💰 Gains aujourd’hui : " + money + "$";
+  gainsEl.innerText = "Revenus estimés : " + money + "$";
+}, 2000);
+
+// Comptabiliser les clics sur les produits
+document.querySelectorAll(".hero .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    clicks++;
+    clicksEl.innerText = "Total clics produits : " + clicks;
+  });
+});// Simulation de gains et statistiques
+let money = 0;
+let clicks = 0;
+
+const moneyEl = document.getElementById("money");
+const clicksEl = document.getElementById("total-clicks");
+const gainsEl = document.getElementById("total-gains");
+
+// Compteur gains simulés
+setInterval(() => {
+  money += Math.floor(Math.random() * 3);
+  moneyEl.innerText = "💰 Gains aujourd’hui : " + money + "$";
+  gainsEl.innerText = "Revenus estimés : " + money + "$";
+}, 2000);
+
+// Comptabiliser les clics sur les produits
+document.querySelectorAll(".hero .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    clicks++;
+    clicksEl.innerText = "Total clics produits : " + clicks;
+  });
+});// Simulation de gains et statistiques
+let money = 0;
+let clicks = 0;
+
+const moneyEl = document.getElementById("money");
+const clicksEl = document.getElementById("total-clicks");
+const gainsEl = document.getElementById("total-gains");
+
+// Compteur gains simulés
+setInterval(() => {
+  money += Math.floor(Math.random() * 3);
+  moneyEl.innerText = "💰 Gains aujourd’hui : " + money + "$";
+  gainsEl.innerText = "Revenus estimés : " + money + "$";
+}, 2000);
+
+// Comptabiliser les clics sur les produits
+document.querySelectorAll(".hero .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    clicks++;
+    clicksEl.innerText = "Total clics produits : " + clicks;
+  });
+});

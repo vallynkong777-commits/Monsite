@@ -1,0 +1,22 @@
+// Simulation de gains et statistiques
+let money = 0;
+let clicks = 0;
+
+const moneyEl = document.getElementById("money");
+const clicksEl = document.getElementById("total-clicks");
+const gainsEl = document.getElementById("total-gains");
+
+// Compteur gains simulés
+setInterval(() => {
+  money += Math.floor(Math.random() * 3);
+  moneyEl.innerText = "💰 Gains aujourd’hui : " + money + "$";
+  gainsEl.innerText = "Revenus estimés : " + money + "$";
+}, 2000);
+
+// Comptabiliser les clics sur les produits
+document.querySelectorAll(".hero .btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    clicks++;
+    clicksEl.innerText = "Total clics produits : " + clicks;
+  });
+});
